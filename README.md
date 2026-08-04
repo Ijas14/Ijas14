@@ -11,7 +11,7 @@ I don't build the polished 1.0 product. If you're looking for CSS animations, I'
 ### ⚡ The Core (Current Focus)
 
 * **[ASH-KV](https://github.com/Ijas14/ASH-KV) (Work in Progress)** 
-  Tiered KV cache management for LLM inference. Built because LLMs shouldn't eat VRAM for breakfast. Features a custom 4-bit quantization layer that mathematically isolates structural spikes to retain reasoning without brute-forcing scale.
+  Tiered KV cache management for LLM inference. 8-number policy surface, fault-tolerant migration engine, hardware-agnostic codec layer.
 * **[InferBench](https://github.com/Ijas14/InferBench)** 
   A benchmark built specifically to stress-test LLM serving systems under concurrent load. The signature "cliff finder" pinpoints exactly when and why an API will inevitably catch fire in production.
 
