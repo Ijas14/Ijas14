@@ -10,14 +10,14 @@ I don't build the polished 1.0 product. If you're looking for CSS animations, I'
 
 ### ⚡ The Core (Current Focus)
 
-* **[ASH-KV](https://github.com/Ijas14/ASH-KV)** 
+* **[ASH-KV](https://github.com/Ijas14/ASH-KV) (Work in Progress)** 
   Tiered KV cache management for LLM inference. Built because LLMs shouldn't eat VRAM for breakfast. Features a custom 4-bit quantization layer that mathematically isolates structural spikes to retain reasoning without brute-forcing scale.
 * **[InferBench](https://github.com/Ijas14/InferBench)** 
   A benchmark built specifically to stress-test LLM serving systems under concurrent load. The signature "cliff finder" pinpoints exactly when and why an API will inevitably catch fire in production.
 
 ### 🧪 Curiosity & Explorations
 
-* **[Fluidic Equilibrium](https://github.com/Ijas14/fluidic-equilibrium-intelligence)** 
+* **[Fluidic Equilibrium](https://github.com/Ijas14/fluidic-equilibrium-intelligence) (Work in Progress)** 
   Fighting the quadratic attention bottleneck. A hybrid SSM architecture (Liquid-S4 + CfC + DEQ) implemented completely from scratch just to see how far state space models can really go.
 * **[CKDG](https://github.com/Ijas14/cyber-kinetic-defense-grid)** 
   Cyber-physical attack detection running on air-gapped local LLMs. Built on the thesis that statistical anomaly detection is just guessing with extra math, whereas physics provides deterministic constraints.
