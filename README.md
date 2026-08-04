@@ -33,4 +33,4 @@ I don't build the polished 1.0 product. If you're looking for CSS animations, I'
 
 <br/>
 
-📫 **Reach out:** [ijasdatai12@gmail.com](mailto:ijasdatai12@gmail.com) | Always open to talking about hard architectural constraints, inference optimization, or what happens when you push hardware past its limits.
+📫 **Reach out:** [ijasdatai12@gmail.com](mailto:ijasdatai12@gmail.com) | Always open to talking about hard architectural constraints, designing fault-tolerant systems, or what happens when you push hardware past its limits.
