@@ -1,36 +1,41 @@
-# 👋 Hi, I'm Ijas
+# Hi, I am Ijas
 
-I am a cross-domain systems architect. I build prototypes and proofs-of-concept that solve hard bottlenecks, and I use AI as an execution engine to build them fast. 
+I am a cross domain systems architect. I build prototypes and proofs of concept to solve compute and memory bottlenecks, using AI as an execution engine to move fast.
 
-I fundamentally reject the industry's default brute-force paradigm of throwing more compute at a problem (mostly because GPUs are too expensive). My philosophy is simple: **understand the physical and mathematical constraints first, prototype the solution in days, and let telemetry win the arguments.** 
+I reject the standard brute force approach of throwing more compute at a problem, mainly because hardware is expensive. My process is direct: understand physical and mathematical constraints first, prototype solutions quickly, and let telemetry guide engineering decisions.
 
-I don't build the polished 1.0 product. If you're looking for CSS animations, I'm the wrong guy. I build the foundational architecture that makes the product possible. When I don't have a specific problem to solve, I run on pure curiosity—usually looking for exactly where systems break under pressure.
+I do not build consumer UI polish. I focus on foundational architecture that makes high load systems work. When I am not solving a specific issue, I explore where systems break under pressure.
 
----
+***
 
-### ⚡ The Core (Current Focus)
+### Current focus
 
-* **[ASH-KV](https://github.com/Ijas14/ASH-KV) (Work in Progress)** 
-  Tiered KV cache management for LLM inference. 8-number policy surface, fault-tolerant migration engine, hardware-agnostic codec layer.
-* **[InferBench](https://github.com/Ijas14/InferBench)** 
-  A benchmark built specifically to stress-test LLM serving systems under concurrent load. The signature "cliff finder" pinpoints exactly when and why an API will inevitably catch fire in production.
+* **[ASH KV](https://github.com/Ijas14/ASH-KV)** (Work in progress)
+  Tiered KV cache management for LLM inference with an 8 parameter policy surface, fault tolerant migration engine, and a hardware agnostic codec layer.
 
-### 🧪 Curiosity & Explorations
+* **[InferBench](https://github.com/Ijas14/InferBench)**
+  A benchmark to stress test LLM serving systems under concurrent load. The cliff finder isolates when and why an API breaks in production.
 
-* **[Fluidic Equilibrium](https://github.com/Ijas14/fluidic-equilibrium-intelligence) (Work in Progress)** 
-  Fighting the quadratic attention bottleneck. A hybrid SSM architecture (Liquid-S4 + CfC + DEQ) implemented completely from scratch just to see how far state space models can really go.
-* **[CKDG](https://github.com/Ijas14/cyber-kinetic-defense-grid)** 
-  Cyber-physical attack detection running on air-gapped local LLMs. Built on the thesis that statistical anomaly detection is just guessing with extra math, whereas physics provides deterministic constraints.
-* **[rocm-doctor](https://github.com/Ijas14/rocm-doctor)** 
-  A zero-dependency diagnostic tool for AMD ROCm installations. Because diagnosing GPU drivers shouldn't require a guessing game and a blood sacrifice.
+### Explorations
 
----
+* **[Fluidic Equilibrium](https://github.com/Ijas14/fluidic-equilibrium-intelligence)** (Work in progress)
+  Targeting the quadratic attention bottleneck. A hybrid SSM architecture combining Liquid S4, CfC, and DEQ written from scratch to test state space model limits.
 
-### ⚙️ How I operate
-* **Contract-First Design:** Code without strict boundaries is just technical debt waiting to happen. 
-* **Trust, but Verify:** I don't trust assumptions about hardware, drivers, or model outputs until the telemetry proves it.
-* **Rapid Prototyping:** I direct the AI to write the boilerplate so I can spend my time designing the architecture and profiling the bottlenecks.
+* **[CKDG](https://github.com/Ijas14/cyber-kinetic-defense-grid)**
+  Cyber physical attack detection running on air gapped local LLMs. Built on the thesis that statistical anomaly detection is guessing with extra math, while physical laws provide deterministic constraints.
 
-<br/>
+* **[rocm doctor](https://github.com/Ijas14/rocm-doctor)**
+  A zero dependency diagnostic tool for AMD ROCm installations, avoiding the guesswork in troubleshooting GPU driver setups.
 
-📫 **Reach out:** [ijasdatai12@gmail.com](mailto:ijasdatai12@gmail.com) | Always open to talking about hard architectural constraints, designing fault-tolerant systems, or what happens when you push hardware past its limits.
+***
+
+### Engineering principles
+
+* **Contract first design:** Systems without clear boundaries accumulate technical debt quickly.
+* **Telemetry verification:** Assumptions about hardware, drivers, or outputs must be backed by benchmark telemetry.
+* **Rapid prototyping:** Architecture design and bottleneck profiling take priority, while automated tooling handles repetitive boilerplate.
+
+***
+
+**Contact:** [ijasdatai12@gmail.com](mailto:ijasdatai12@gmail.com)
+Open to discussing architectural constraints, fault tolerant systems, and hardware behavior under heavy load.
